@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "name": "GitRank",
+      "thumbnail": "https://images.pexels.com/photos/1089438/pexels-photo-1089438.jpeg",
+      "description": "This is the first project. lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "url": "https://example.com/project-one"
+    },
+    {
+      "name": "MemeHub",
+      "thumbnail": "https://images.pexels.com/photos/11035359/pexels-photo-11035359.jpeg",
+      "description": "This is the second project.",
+      "url": "https://meme-warehouse.vercel.app/"
+    },
+    {
+      "name": "MovieVerse",
+      "thumbnail": "https://images.pexels.com/photos/11035359/pexels-photo-11035359.jpeg",
+      "description": "This is the third project.",
+      "url": "https://moviehub-zeta.vercel.app/"
+    },
+    {
+      "name": "HospitalProject",
+      "thumbnail": "https://images.pexels.com/photos/11035359/pexels-photo-11035359.jpeg",
+      "description": "This is the fourth project.",
+      "url": "https://hospital-project-peach.vercel.app/"
+    }
+  ]
+}
