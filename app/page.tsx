@@ -1,5 +1,6 @@
+import MyEducation from "./component/education";
 import IntroSection from "./component/intro-section";
-import Navbar from "./component/navbar";
+import { Navbar } from "./component/navbar";
 import ProjectSection from "./component/projects-section";
 
 export default function Home() {
@@ -9,9 +10,9 @@ export default function Home() {
 
         <IntroSection />
         <ProjectSection />
+        <MyEducation />
       </div>
-      <div className="fixed bottom-2 z-20  left-1/2 -translate-x-1/2">
-
+      <div className="fixed bottom-12 z-20  left-1/2 -translate-x-1/2">
         <Navbar />
       </div>
     </div>

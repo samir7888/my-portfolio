@@ -21,7 +21,7 @@ const IntroSection = () => {
   return (
     <div className="flex items-center h-60 justify-between">
       <div>
-        <span className="font-normal text-3xl tracking-tighter">hi, whatever</span>
+        <span className="font-normal text-3xl tracking-tighter">hi, <span className="font-semibold">Sameer </span>here</span>
         <p>been here for {years} years</p>
       </div>
       <div>
