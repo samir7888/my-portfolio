@@ -1,41 +1,44 @@
-"use client"
-import Image from 'next/image'
-import projects from '../data/project.json'
-import { ProjectType } from '../types/project-type'
-import Link from 'next/link'
-import { motion } from "motion/react"
-import { useEffect, useRef, useState } from 'react'
-import { Button } from '@/components/ui/button'
+"use client";
+import Image from "next/image";
+import projects from "../data/project.json";
+import { ProjectType } from "../types/project-type";
+import Link from "next/link";
+import { motion } from "motion/react";
+import { useEffect, useRef, useState } from "react";
+import { Button } from "@/components/ui/button";
 
 const ProjectSection = () => {
-  const [projectsInView, setProjectsInView] = useState<ProjectType | null>(null)
-  const divRef = useRef<HTMLDivElement>(null)
+  const [projectsInView, setProjectsInView] = useState<ProjectType | null>(
+    null
+  );
+  const divRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     function handleClickOutside(e: MouseEvent) {
       if (divRef.current && !divRef.current.contains(e.target as Node)) {
-        setProjectsInView(null)
+        setProjectsInView(null);
       }
     }
-    document.addEventListener("mousedown", handleClickOutside)
-    return () => document.removeEventListener("mousedown", handleClickOutside)
-  }, [])
+    document.addEventListener("mousedown", handleClickOutside);
+
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
 
   return (
-    <div>
-      <h2 className="text-2xl font-bold mb-4">Cool Projects</h2>
+    <div className="mt-8">
+      <h2 className="text-2xl font-bold mb-4">Proof of Works</h2>
 
-      <div className='relative min-h-[400px]'>
+      <div className="relative min-h-[400px]">
         {projectsInView && (
           <motion.div
             ref={divRef}
             layoutId={`card-${projectsInView.name}`}
-            className='absolute max-w-sm mx-auto z-10 inset-0 h-[400px] border-2 border-neutral-200 dark:border-neutral-800 rounded-2xl dark:bg-black'
+            className="absolute max-w-sm mx-auto z-10 bg-white  inset-0 h-fit border-2 border-neutral-200 dark:border-neutral-800 rounded-2xl dark:bg-black"
           >
-            <div className='flex flex-col p-4 h-full justify-around'>
+            <div className="flex flex-col p-4 h-fit justify-around">
               <motion.div layoutId={`image-${projectsInView.name}`}>
                 <Image
-                  className='object-cover w-full size-40 rounded-2xl'
+                  className="object-cover w-full size-52 rounded-2xl"
                   width={600}
                   height={500}
                   src={projectsInView.thumbnail}
@@ -43,25 +46,36 @@ const ProjectSection = () => {
                 />
               </motion.div>
 
-              <motion.h1 layoutId={`title-${projectsInView.name}`} className='text-2xl font-semibold'>
+              <motion.h1
+                layoutId={`title-${projectsInView.name}`}
+                className="text-2xl py-2 font-semibold"
+              >
                 {projectsInView.name}
               </motion.h1>
 
-              <motion.div className='overflow-auto no-scrollbar pb-8 h-24 mask-b-from-0.5'>
-                <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} >{projectsInView.description}</motion.p>
+              <motion.div className="overflow-auto no-scrollbar pt-2 pb-8 h-24 mask-b-from-0.5">
+                <motion.p
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                >
+                  {projectsInView.description}
+                </motion.p>
               </motion.div>
 
               <motion.a layoutId={`link-${projectsInView.name}`}>
-                <Link target='_blank' className='px-2 py-1 w-fit' href={projectsInView.url}>
-                  <Button className='bg-neutral-800'>View</Button>
+                <Link
+                  target="_blank"
+                  className="px-2 py-1 w-fit"
+                  href={projectsInView.url}
+                >
+                  <Button className="bg-neutral-800 dark:bg-neutral-200">
+                    View
+                  </Button>
                 </Link>
               </motion.a>
             </div>
           </motion.div>
         )}
-
-
-
 
         <ul className="space-y-2">
           {projects.projects.map((project: ProjectType) => (
@@ -69,22 +83,24 @@ const ProjectSection = () => {
               onClick={() => setProjectsInView(project)}
               layoutId={`card-${project.name}`}
               key={project.name}
-              className='flex cursor-pointer items-center p-4 border-2 border-neutral-200 dark:border-neutral-800 rounded-2xl justify-between'
+              className="flex cursor-pointer items-center p-4 border-2 border-neutral-200 dark:border-neutral-800 rounded-2xl justify-between"
             >
               <motion.div layoutId={`image-${project.name}`}>
                 <Image
                   width={100}
                   height={100}
-                  className='rounded-full size-12'
+                  className="rounded-full size-12 object-cover"
                   src={project.thumbnail}
                   alt={project.name}
                 />
               </motion.div>
 
-              <motion.h1 layoutId={`title-${project.name}`}>{project.name}</motion.h1>
+              <motion.h1 layoutId={`title-${project.name}`}>
+                {project.name}
+              </motion.h1>
 
               <motion.a layoutId={`link-${project.name}`}>
-                <Link target='_blank' className='px-2 py-1' href={project.url}>
+                <Link target="_blank" className="px-2 py-1" href={project.url}>
                   <Button>View</Button>
                 </Link>
               </motion.a>
@@ -93,7 +109,7 @@ const ProjectSection = () => {
         </ul>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default ProjectSection
+export default ProjectSection;
