@@ -8,7 +8,7 @@ import WorkedPlaces from "./component/worked-places";
 export default function Home() {
   return (
     <div className="relative min-h-screen dark:bg-black flex flex-col justify-between pb-34">
-      <div>
+      <div className="px-2 md:px-0">
 
         <IntroSection />
         <AboutMe />

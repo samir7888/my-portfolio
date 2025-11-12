@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://basnetsameer.com.np/", // Replace with your actual domain
-    title: "Sameer Basnet - Frontend Developer & UI/UX Designer",
+    title: "Sameer Basnet - Frontend Developer",
     description:
       "Experienced Frontend Developer specializing in React, Next.js, and modern web technologies. Creating responsive, user-friendly applications with clean code and exceptional user experiences.",
     siteName: "Sameer Basnet Portfolio",
