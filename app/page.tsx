@@ -16,7 +16,7 @@ export default function Home() {
         <ProjectSection />
         <MyEducation />
       </div>
-      <div className="fixed bottom-12 z-20  left-1/2 -translate-x-1/2">
+      <div className="fixed bottom-22 md:bottom-12 z-20  left-1/2 -translate-x-1/2">
         <Navbar />
       </div>
     </div>
