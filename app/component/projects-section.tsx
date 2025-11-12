@@ -6,6 +6,7 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { Github } from "lucide-react";
 
 const ProjectSection = () => {
   const [projectsInView, setProjectsInView] = useState<ProjectType | null>(
@@ -62,7 +63,7 @@ const ProjectSection = () => {
                 </motion.p>
               </motion.div>
 
-              <motion.a layoutId={`link-${projectsInView.name}`}>
+              <motion.a layoutId={`link-${projectsInView.name}`} className="flex items-center">
                 <Link
                   target="_blank"
                   className="px-2 py-1 w-fit"
@@ -70,6 +71,15 @@ const ProjectSection = () => {
                 >
                   <Button className="bg-neutral-800 dark:bg-neutral-200">
                     View
+                  </Button>
+                </Link>
+                <Link
+                  target="_blank"
+                  className="px-2 py-1 w-fit"
+                  href={projectsInView.githubLink}
+                >
+                  <Button className="bg-neutral-800 dark:bg-neutral-200">
+                    <Github />
                   </Button>
                 </Link>
               </motion.a>

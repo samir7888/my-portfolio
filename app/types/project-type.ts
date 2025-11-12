@@ -3,4 +3,5 @@ export type ProjectType = {
     thumbnail: string;
     description: string;
     url: string;
+    githubLink: string;
 };

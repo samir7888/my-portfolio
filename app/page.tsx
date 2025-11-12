@@ -1,3 +1,4 @@
+import AboutMe from "./component/about";
 import MyEducation from "./component/education";
 import IntroSection from "./component/intro-section";
 import { Navbar } from "./component/navbar";
@@ -10,6 +11,7 @@ export default function Home() {
       <div>
 
         <IntroSection />
+        <AboutMe />
         <WorkedPlaces />
         <ProjectSection />
         <MyEducation />

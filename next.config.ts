@@ -1,9 +1,26 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  images:{
-    domains: ['amritwt.me','via.placeholder.com','images.pexels.com','cmsback.e-aribt.com'],
-  }
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "amritwt.me",
+      },
+      {
+        protocol: "https",
+        hostname: "via.placeholder.com",
+      },
+      {
+        protocol: "https",
+        hostname: "images.pexels.com",
+      },
+      {
+        protocol: "https",
+        hostname: "cmsback.e-aribt.com",
+      },
+    ],
+  },
 };
 
 export default nextConfig;

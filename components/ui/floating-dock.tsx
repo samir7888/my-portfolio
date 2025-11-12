@@ -12,7 +12,6 @@ import {
 } from "motion/react";
 import Link from "next/link";
 import { ModeToggle } from "../theme-toggle";
-import { SeparatorHorizontalIcon, SeparatorVertical } from "lucide-react";
 
 
 export const FloatingDock = ({
@@ -168,7 +167,7 @@ function IconContainer({
   const [hovered, setHovered] = useState(false);
 
   return (
-    <Link target="_blank" href={href}>
+    <Link target="_self" href={href}>
       <motion.div
         ref={ref}
         style={{ width, height }}
