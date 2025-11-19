@@ -1,6 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sameer's Portfolio
 
-## Getting Started
+Welcome to my personal portfolio website! This project showcases my skills, experience, and projects as a developer. It's built with modern web technologies to ensure performance, accessibility, and a great user experience.
+
+## 🚀 Tech Stack
+
+This portfolio is built using the following technologies:
+
+- **Framework:** [Next.js 15](https://nextjs.org/) (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **UI Components:** [Radix UI](https://www.radix-ui.com/) / [Shadcn UI](https://ui.shadcn.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/) & [Tailwind CSS Animate](https://github.com/jamiebuilds/tailwindcss-animate)
+- **Icons:** [Lucide React](https://lucide.dev/) & [Tabler Icons](https://tabler-icons.io/)
+- **Form Handling:** [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
+- **Charts:** [Recharts](https://recharts.org/)
+- **Theme:** Dark Mode support via `next-themes`
+
+## 📂 Project Structure
+
+- **`app/`**: Contains the main application logic, pages, and layouts (App Router).
+- **`components/`**: Reusable UI components, including Shadcn UI primitives and custom portfolio sections.
+- **`lib/`**: Utility functions and shared logic.
+- **`public/`**: Static assets like images and fonts.
+
+## ✨ Key Sections
+
+- **Introduction**: A brief welcome and introduction.
+- **About Me**: Detailed information about my background and skills.
+- **Work Experience**: A timeline or list of my professional experience.
+- **Projects**: Showcasing my key projects with descriptions and links.
+- **Education**: My educational background.
+
+## 🛠️ Getting Started
 
 First, run the development server:
 
@@ -18,19 +49,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is for personal use and demonstration.
