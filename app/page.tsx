@@ -12,8 +12,11 @@ export default function Home() {
 
         <IntroSection />
         <AboutMe />
+        <div className="relative">
+
         <WorkedPlaces />
         <ProjectSection />
+          </div>
         <MyEducation />
       </div>
       <div className="fixed bottom-22 md:bottom-12 z-20  left-1/2 -translate-x-1/2">

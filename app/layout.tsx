@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     siteName: "Sameer Basnet Portfolio",
     images: [
       {
-        url: "/og-image.jpg", // Add your Open Graph image
+        url: "/og-image.png", // Add your Open Graph image
         width: 1200,
         height: 630,
         alt: "Sameer Basnet - Frontend Developer Portfolio",

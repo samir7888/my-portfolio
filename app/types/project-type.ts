@@ -4,4 +4,5 @@ export type ProjectType = {
     description: string;
     url: string;
     githubLink: string;
+    technology: string[];
 };
