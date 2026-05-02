@@ -1,0 +1,74 @@
+# Robots.txt file for SEO
+# Allow all search engine bots and AI crawlers to index the website
+
+# Default rules for all bots
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+# Specific rules for common search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Duckduckbot
+Allow: /
+
+# AI Crawlers and Bots
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Perplexity
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Slotovod
+Allow: /
+
+# Sitemap
+Sitemap: https://sameerbasnet.com/sitemap.xml
+Sitemap: https://sameerbasnet.com/sitemap-0.xml
+
+# Crawl delay to prevent server overload (in seconds)
+Crawl-delay: 1
+
+# Request rate (pages per second) - higher is faster
+Request-rate: 30/60
