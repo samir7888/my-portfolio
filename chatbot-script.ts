@@ -1,6 +1,11 @@
+import dotenv from "dotenv";
+dotenv.config();
+
 import { readdir, readFile } from "fs/promises";
 import path from "path";
 import { chunkText } from "./lib/chunk.ts";
+import { embedChunks } from "./lib/embedding.ts";
+import { index } from "./lib/pinecone.ts";
 
 async function buildKnowledgeChunks() {
   const knowledgeDir = path.join(process.cwd(), "knowledge");
@@ -9,7 +14,7 @@ async function buildKnowledgeChunks() {
     .map((entry) => entry.name)
     .sort();
 
-  const allChunks: Array<{ id: string; content: string; metadata:  Record<string, string> }> = [];
+  const allChunks: Array<{ id: string; content: string; metadata: Record<string, string> }> = [];
 
   for (const file of files) {
     const filePath = path.join(knowledgeDir, file);
@@ -24,7 +29,24 @@ async function buildKnowledgeChunks() {
 buildKnowledgeChunks()
   .then((chunks) => {
     console.log(`Processed ${chunks.length} chunks from knowledge files.`);
-    console.log(chunks.slice(0, 3));
+    return embedChunks(chunks);
+  })
+  .then((embedded) => {
+    for (const chunk of embedded) {
+
+      index.upsert({
+        records: [
+          {
+            id: chunk.id,
+            values: chunk.embedding,
+            metadata: {
+              source: chunk.metadata.source,
+            }
+          }
+        ]
+      })
+    }
+    console.log(`Total embedded chunks: ${embedded.length}`);
   })
   .catch((error) => {
     console.error("Failed to build knowledge chunks:", error);
