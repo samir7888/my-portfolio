@@ -24,3 +24,13 @@ export async function embedChunks(
 
   return embedded;
 }
+
+export async function embedQuery(query: string) {
+  if (!embeddings) {
+    embeddings = new GoogleGenerativeAIEmbeddings({
+      model: "gemini-embedding-001",
+      apiKey: process.env.GOOGLE_API_KEY!
+    });
+  }
+  return await embeddings.embedQuery(query);
+}

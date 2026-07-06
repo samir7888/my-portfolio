@@ -4,6 +4,7 @@ import IntroSection from "./component/intro-section";
 import { Navbar } from "./component/navbar";
 import ProjectSection from "./component/projects-section";
 import WorkedPlaces from "./component/worked-places";
+import { Chatbot } from "./component/chatbot";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
       <div className="fixed bottom-22 md:bottom-12 z-20  left-1/2 -translate-x-1/2">
         <Navbar />
       </div>
+      <Chatbot />
     </div>
   );
 }

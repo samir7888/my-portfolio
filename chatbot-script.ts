@@ -41,6 +41,7 @@ buildKnowledgeChunks()
             values: chunk.embedding,
             metadata: {
               source: chunk.metadata.source,
+              content: chunk.content,
             }
           }
         ]
