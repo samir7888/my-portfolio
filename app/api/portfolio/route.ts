@@ -53,49 +53,28 @@ export async function GET(request: NextRequest) {
       },
       projects: [
         {
-          name: "GitRank",
+          name: "DairyFlow",
           description:
-            "A comprehensive GitHub analytics platform that visualizes active developers by location",
-          url: "https://gitrank.vercel.app/",
-          github: "https://github.com/samir7888/Git-Rank",
-          technologies: [
-            "nextjs",
-            "tailwind",
-            "typescript",
-            "recharts",
-            "motion",
-          ],
+            "Digital milk sales tracker and analytics dashboard for dairy farmers",
+          url: "https://dairyflow.basnetsameer.com.np/",
+          github: "https://github.com/samir7888/DairyFlow",
+          technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL", "Clerk", "Chart.js"],
         },
         {
-          name: "MemeHub",
+          name: "BillNotify",
           description:
-            "An interactive meme creation studio with advanced canvas-based editing tools",
-          url: "https://meme-warehouse.vercel.app/",
-          github: "https://github.com/samir7888/Meme-hub",
-          technologies: [
-            "nextjs",
-            "react",
-            "postgresql",
-            "tailwind",
-            "typescript",
-            "imagekit",
-          ],
+            "Nepal utility bill monitor that emails you when your NEA bill is payable",
+          url: "https://billnotify.basnetsameer.com.np/",
+          github: "https://github.com/samir7888/BillNotify",
+          technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL", "Clerk", "Resend", "BullMQ", "Redis", "Recharts"],
         },
         {
-          name: "MovieVerse",
+          name: "Nepali Samachar",
           description:
-            "A comprehensive movie discovery platform with intelligent search functionality",
-          url: "https://moviehub-zeta.vercel.app/",
-          github: "https://github.com/samir7888/moviehub",
-          technologies: ["react", "vite"],
-        },
-        {
-          name: "HospitalProject",
-          description:
-            "A comprehensive healthcare website with patient portal and CMS",
-          url: "https://hospital-project-peach.vercel.app/",
-          github: "https://github.com/samir7888/Hospital-project",
-          technologies: ["nextjs", "react", "tailwind", "typescript"],
+            "Bilingual Nepali and English news platform with automated publishing",
+          url: "https://www.nepalisamachar.xyz/",
+          github: "https://github.com/samir7888/newss",
+          technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Drizzle ORM", "PostgreSQL", "next-intl", "GitHub Actions"],
         },
       ],
       skills: {
