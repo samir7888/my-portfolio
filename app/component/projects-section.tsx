@@ -51,7 +51,7 @@ const ProjectSection = () => {
               <div className="flex gap-2 mt-2 flex-wrap">
                 {
                   projectsInView.technology.map((tech: string) => (
-                    <span key={tech} className="px-2 capitalize py-1 bg-neutral-200 dark:bg-neutral-800 rounded-full">
+                    <span key={tech} className="px-2 py-1 bg-neutral-200 dark:bg-neutral-800 rounded-full">
                       {tech}
                     </span>
                   ))
