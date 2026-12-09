@@ -27,7 +27,7 @@ const ProjectSection = () => {
 
   return (
     <div className="mt-8">
-      <h2 className="text-2xl font-bold mb-4">Proof of Works</h2>
+      <h2 className="text-2xl font-bold mb-4">Selected Projects</h2>
 
       <div>
         {projectsInView && (

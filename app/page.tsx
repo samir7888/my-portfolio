@@ -4,6 +4,7 @@ import IntroSection from "./component/intro-section";
 import { Navbar } from "./component/navbar";
 import ProjectSection from "./component/projects-section";
 import WorkedPlaces from "./component/worked-places";
+import Skills from "./component/skills";
 import { Chatbot } from "./component/chatbot";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <div className="relative">
 
         <WorkedPlaces />
+        <Skills />
         <ProjectSection />
           </div>
         <MyEducation />
