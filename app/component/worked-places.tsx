@@ -12,15 +12,15 @@ interface Experience {
 const Experiences = [
     {
         company: 'Abhyam Robotics institution of business and technology',
-        role: 'Frontend Developer',
-        description: 'I learnt about react query and Nextjs with SEO stuffs and worked on real world projects.',
+        role: 'Full Stack Developer (Intern)',
+        description: 'I built the institution\'s public website end-to-end with Next.js, React and Tailwind CSS, and developed Node.js API endpoints with validation and rate limiting backed by PostgreSQL and Redis. I also learnt React Query and Next.js SEO practices while working on real-world projects.',
         logo: 'https://cmsback.e-aribt.com/uploads/aribt%20redesigned-ff9a-ef81.png',
         duration: 'March 2025 - February 2026'
     },
     {
         company: "BAALVION INDUSTRIES PRIVATE LIMITED",
-        role: 'Co-Founder - Frontend Developer',
-        description: 'I am currently working as a frontend developer at Baalvion, where I am responsible for developing and maintaining the user interface of more than 5 web applications. I collaborate with the design and backend teams to create seamless and responsive user experiences.',
+        role: 'Full Stack Developer',
+        description: 'I am currently working as a full stack developer at Baalvion, where I own the development of more than 5 web applications from database to UI. I design REST API endpoints with Node.js (NestJS/Express), model data in PostgreSQL with Prisma, add rate limiting, use Redis for caching and background job queues, and build responsive Next.js interfaces. I collaborate closely with the design team to ship features.',
         logo: '/baalvion.jpg',
         duration: 'March 2026 - present'
     }
