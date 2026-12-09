@@ -1,7 +1,7 @@
 const About = [
-  "Passionate Frontend Developer specializing in modern web technologies and user experience design",
-  "Over a year of professional experience as a Frontend Developer intern, building scalable React and Next.js applications",
-  "Proficient in React, Next.js, Framer Motion, Express.js, NestJS, Docker, and modern development workflows",
+  "Passionate Full Stack Developer building end-to-end web applications with Next.js, React, Node.js, PostgreSQL and Redis",
+  "Over a year of professional experience as a Full Stack Developer, building scalable React, Next.js and Node.js applications with REST APIs, authentication and rate limiting",
+  "Proficient in React, Next.js, TypeScript, Express.js, NestJS, Prisma, PostgreSQL, Redis, Docker, and modern development workflows",
   "Active hackathon participant with proven success - competed in two major hackathons and secured first place in one",
 ];
 const AboutMe = () => {

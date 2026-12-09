@@ -15,13 +15,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Sameer Basnet - Frontend Developer",
+    default: "Sameer Basnet - Full Stack Developer",
     template: "%s | Sameer Basnet",
   },
   description:
-    "Experienced Frontend Developer specializing in React, Next.js, and modern web technologies. Creating responsive, user-friendly applications with clean code and exceptional user experiences.",
+    "Full Stack Developer building end-to-end web applications with Next.js, React, Node.js, PostgreSQL and Redis. Creating fast, secure and user-friendly applications with clean code.",
   keywords: [
+    "Full Stack Developer",
     "Frontend Developer",
+    "Backend Developer",
     "React Developer",
     "Next.js Developer",
     "JavaScript Developer",
@@ -48,24 +50,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://basnetsameer.com.np/", // Replace with your actual domain
-    title: "Sameer Basnet - Frontend Developer",
+    title: "Sameer Basnet - Full Stack Developer",
     description:
-      "Experienced Frontend Developer specializing in React, Next.js, and modern web technologies. Creating responsive, user-friendly applications with clean code and exceptional user experiences.",
+      "Full Stack Developer building end-to-end web applications with Next.js, React, Node.js, PostgreSQL and Redis. Creating fast, secure and user-friendly applications with clean code.",
     siteName: "Sameer Basnet Portfolio",
     images: [
       {
         url: "/og-image.png", // Add your Open Graph image
         width: 1200,
         height: 630,
-        alt: "Sameer Basnet - Frontend Developer Portfolio",
+        alt: "Sameer Basnet - Full Stack Developer Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sameer Basnet - Frontend Developer & UI/UX Designer",
+    title: "Sameer Basnet - Full Stack Developer",
     description:
-      "Experienced Frontend Developer specializing in React, Next.js, and modern web technologies.",
+      "Full Stack Developer building web applications with Next.js, React, Node.js and PostgreSQL.",
     creator: "@sameerbasnet", // Replace with your Twitter handle
     images: ["/og-image.jpg"], // Add your Twitter card image
   },
